@@ -89,26 +89,30 @@ Press **'q'** to exit.
 
 ```bash
 pip install opencv-python numpy scikit-learn joblib
+```
 Step 2 – Build Visual Vocabulary
+```bash
 python build_vocab.py
-
+```
 
 This generates:
 
 vocabulary.pkl
 
 Step 3 – Train the Model
+```bash
 python train_model.py
-
+```
 
 This generates:
 
 orb_model.pkl
 
 Step 4 – Run Real-Time Detection
+```bash
 python realtime_predict.py
-
-📊 Recommended Configuration
+```
+## 📊 Recommended Configuration
 
 ORB Features: 1000–1500
 
@@ -120,7 +124,7 @@ Plain background for best performance
 
 Good lighting conditions
 
-🎯 Advantages of ORB
+## 🎯 Advantages of ORB
 
 Fast and efficient
 
@@ -132,7 +136,7 @@ Suitable for real-time applications
 
 Lightweight compared to SIFT
 
-⚠ Limitations
+## ⚠ Limitations
 
 Sensitive to extreme lighting changes
 
@@ -140,7 +144,7 @@ Background clutter may reduce accuracy
 
 Performance depends on dataset diversity
 
-🔮 Future Improvements
+## 🔮 Future Improvements
 
 Skin color segmentation for better ROI
 
@@ -154,7 +158,7 @@ Deploy as GUI application
 
 Convert to deep learning-based solution
 
-📈 Applications
+## 📈 Applications
 
 Human-computer interaction
 
@@ -164,7 +168,7 @@ Gesture-based control systems
 
 Assistive technologies
 
-👨‍💻 Author
+## 👨‍💻 Author
 
 Jatin Dhawad
 
